@@ -1,0 +1,190 @@
+|--- BodyWordCount <= 57.50
+|   |--- UrlCount <= 1.50
+|   |   |--- SenderIsFreeMail <= 0.50
+|   |   |   |--- QuestionCount <= 0.50
+|   |   |   |   |--- UrlCount <= 0.50
+|   |   |   |   |   |--- SubjectCapsRatio <= 0.12
+|   |   |   |   |   |   |--- BodyCapsRatio <= 0.02
+|   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |--- BodyCapsRatio >  0.02
+|   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |--- SubjectCapsRatio >  0.12
+|   |   |   |   |   |   |--- SubjectLength <= 24.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |--- SubjectLength >  24.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |--- UrlCount >  0.50
+|   |   |   |   |   |--- BodyWordCount <= 20.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- BodyWordCount >  20.50
+|   |   |   |   |   |   |--- ExclamationCount <= 0.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |--- ExclamationCount >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- QuestionCount >  0.50
+|   |   |   |   |--- ExclamationCount <= 0.50
+|   |   |   |   |   |--- BodyCapsRatio <= 0.01
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- BodyCapsRatio >  0.01
+|   |   |   |   |   |   |--- BodyWordCount <= 27.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |--- BodyWordCount >  27.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |--- ExclamationCount >  0.50
+|   |   |   |   |   |--- BodyWordCount <= 36.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- BodyWordCount >  36.50
+|   |   |   |   |   |   |--- BodyCapsRatio <= 0.06
+|   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |--- BodyCapsRatio >  0.06
+|   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |--- SenderIsFreeMail >  0.50
+|   |   |   |--- BodyCapsRatio <= 0.04
+|   |   |   |   |--- QuestionCount <= 2.50
+|   |   |   |   |   |--- HasUrl <= 0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- HasUrl >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- QuestionCount >  2.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- BodyCapsRatio >  0.04
+|   |   |   |   |--- HasUrl <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- HasUrl >  0.50
+|   |   |   |   |   |--- class: 0
+|   |--- UrlCount >  1.50
+|   |   |--- BodyWordCount <= 26.50
+|   |   |   |--- SubjectCapsRatio <= 0.06
+|   |   |   |   |--- BodyCapsRatio <= 0.03
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- BodyCapsRatio >  0.03
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- SubjectCapsRatio >  0.06
+|   |   |   |   |--- class: 0
+|   |   |--- BodyWordCount >  26.50
+|   |   |   |--- SubjectCapsRatio <= 0.04
+|   |   |   |   |--- SubjectCapsRatio <= 0.01
+|   |   |   |   |   |--- BodyWordCount <= 45.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- BodyWordCount >  45.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- SubjectCapsRatio >  0.01
+|   |   |   |   |   |--- BodyCapsRatio <= 0.08
+|   |   |   |   |   |   |--- SubjectLength <= 50.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- SubjectLength >  50.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- BodyCapsRatio >  0.08
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- SubjectCapsRatio >  0.04
+|   |   |   |   |--- class: 0
+|--- BodyWordCount >  57.50
+|   |--- SubjectLength <= 27.50
+|   |   |--- BodyCapsRatio <= 0.09
+|   |   |   |--- SubjectLength <= 4.50
+|   |   |   |   |--- QuestionCount <= 2.00
+|   |   |   |   |   |--- BodyWordCount <= 174.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- BodyWordCount >  174.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- QuestionCount >  2.00
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- SubjectLength >  4.50
+|   |   |   |   |--- QuestionCount <= 1.50
+|   |   |   |   |   |--- UrlCount <= 1.50
+|   |   |   |   |   |   |--- BodyWordCount <= 89.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |--- BodyWordCount >  89.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 10
+|   |   |   |   |   |--- UrlCount >  1.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- QuestionCount >  1.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- BodyCapsRatio >  0.09
+|   |   |   |--- SubjectCapsRatio <= 0.24
+|   |   |   |   |--- ExclamationCount <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- ExclamationCount >  0.50
+|   |   |   |   |   |--- BodyWordCount <= 80.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- BodyWordCount >  80.50
+|   |   |   |   |   |   |--- ExclamationCount <= 5.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ExclamationCount >  5.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- SubjectCapsRatio >  0.24
+|   |   |   |   |--- SubjectCapsRatio <= 0.27
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- SubjectCapsRatio >  0.27
+|   |   |   |   |   |--- class: 0
+|   |--- SubjectLength >  27.50
+|   |   |--- UrlCount <= 1.50
+|   |   |   |--- ExclamationCount <= 2.50
+|   |   |   |   |--- BodyWordCount <= 68.50
+|   |   |   |   |   |--- QuestionCount <= 0.50
+|   |   |   |   |   |   |--- FinancialWordCount <= 0.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |--- FinancialWordCount >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- QuestionCount >  0.50
+|   |   |   |   |   |   |--- BodyCapsRatio <= 0.03
+|   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |--- BodyCapsRatio >  0.03
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- BodyWordCount >  68.50
+|   |   |   |   |   |--- QuestionCount <= 0.50
+|   |   |   |   |   |   |--- BodyWordCount <= 135.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |--- BodyWordCount >  135.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |--- QuestionCount >  0.50
+|   |   |   |   |   |   |--- ExclamationCount <= 0.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |--- ExclamationCount >  0.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |--- ExclamationCount >  2.50
+|   |   |   |   |--- BodyWordCount <= 226.50
+|   |   |   |   |   |--- SubjectCapsRatio <= 0.05
+|   |   |   |   |   |   |--- ExclamationCount <= 7.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |--- ExclamationCount >  7.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- SubjectCapsRatio >  0.05
+|   |   |   |   |   |   |--- QuestionCount <= 1.50
+|   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |--- QuestionCount >  1.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- BodyWordCount >  226.50
+|   |   |   |   |   |--- SubjectLength <= 28.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- SubjectLength >  28.50
+|   |   |   |   |   |   |--- BodyWordCount <= 514.00
+|   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |--- BodyWordCount >  514.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |--- UrlCount >  1.50
+|   |   |   |--- ExclamationCount <= 3.50
+|   |   |   |   |--- BodyWordCount <= 94.50
+|   |   |   |   |   |--- FinancialWordCount <= 0.50
+|   |   |   |   |   |   |--- QuestionCount <= 30.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- QuestionCount >  30.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- FinancialWordCount >  0.50
+|   |   |   |   |   |   |--- ExclamationCount <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ExclamationCount >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- BodyWordCount >  94.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- ExclamationCount >  3.50
+|   |   |   |   |--- BodyWordCount <= 255.00
+|   |   |   |   |   |--- SubjectCapsRatio <= 0.07
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- SubjectCapsRatio >  0.07
+|   |   |   |   |   |   |--- BodyWordCount <= 240.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- BodyWordCount >  240.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- BodyWordCount >  255.00
+|   |   |   |   |   |--- class: 0

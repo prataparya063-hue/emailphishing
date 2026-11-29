@@ -1,0 +1,235 @@
+{
+  "tabular_features": [
+    "SubjectLength",
+    "BodyWordCount",
+    "SubjectCapsRatio",
+    "BodyCapsRatio",
+    "ExclamationCount",
+    "QuestionCount",
+    "DollarCount",
+    "UrgencyWordCount",
+    "FinancialWordCount",
+    "CredentialWordCount",
+    "UrlCount",
+    "HasUrl",
+    "HasIpUrl",
+    "HtmlTagCount",
+    "SuspiciousTldCount",
+    "SenderIsFreeMail"
+  ],
+  "best_model_name": "LightGBM",
+  "decision_tree_summary": {
+    "best_params": {
+      "ccp_alpha": 0.0005,
+      "criterion": "entropy",
+      "max_depth": 16,
+      "min_samples_leaf": 1
+    },
+    "best_cv_accuracy": 0.9491666666666667,
+    "tree_depth": 16,
+    "n_leaves": 174,
+    "depth_curve": [
+      {
+        "max_depth": "2",
+        "train_acc": 0.8591145833333333,
+        "cv_acc": 0.8590625000000001
+      },
+      {
+        "max_depth": "4",
+        "train_acc": 0.9197916666666668,
+        "cv_acc": 0.9148958333333332
+      },
+      {
+        "max_depth": "6",
+        "train_acc": 0.9472395833333334,
+        "cv_acc": 0.934375
+      },
+      {
+        "max_depth": "8",
+        "train_acc": 0.961640625,
+        "cv_acc": 0.9408333333333335
+      },
+      {
+        "max_depth": "10",
+        "train_acc": 0.9764322916666666,
+        "cv_acc": 0.9447916666666666
+      },
+      {
+        "max_depth": "12",
+        "train_acc": 0.9880208333333332,
+        "cv_acc": 0.9465625000000001
+      },
+      {
+        "max_depth": "14",
+        "train_acc": 0.9948958333333333,
+        "cv_acc": 0.9464583333333334
+      },
+      {
+        "max_depth": "16",
+        "train_acc": 0.9980989583333333,
+        "cv_acc": 0.945
+      },
+      {
+        "max_depth": "20",
+        "train_acc": 1.0,
+        "cv_acc": 0.9436458333333333
+      }
+    ]
+  },
+  "dataset_audit": {
+    "raw_rows": 12000,
+    "clean_rows": 12000,
+    "missing_subject": 10,
+    "missing_body": 0,
+    "duplicate_rows_removed": 0,
+    "raw_class_counts": {
+      "0": 6000,
+      "1": 6000
+    },
+    "clean_class_counts": {
+      "0": 6000,
+      "1": 6000
+    },
+    "columns": [
+      "sender",
+      "receiver",
+      "date",
+      "subject",
+      "body",
+      "label",
+      "urls"
+    ]
+  },
+  "split_sizes": {
+    "train": 9600,
+    "test": 2400
+  },
+  "artifact_sizes_kb": {
+    "decision_tree_tuned.joblib": 6.6,
+    "random_forest.joblib": 4824.1,
+    "best_model.joblib": 476.7,
+    "vectorizer.joblib": 31.2,
+    "model_suite.joblib": 9219.8
+  },
+  "leaderboard": [
+    {
+      "Model": "SVM (Linear Calibrated)",
+      "CV_Accuracy": 0.9893749999999999,
+      "CV_Accuracy_Std": 0.0005311478659992662,
+      "CV_F1": 0.9894038666762629,
+      "CV_ROC_AUC": 0.9984153645833332,
+      "Test_Accuracy": 0.99375,
+      "Test_Acc_CI95_Low": 0.9908229166666667,
+      "Test_Acc_CI95_High": 0.9966666666666667,
+      "Test_Precision": 0.9925187032418953,
+      "Test_Recall": 0.995,
+      "Test_F1": 0.9937578027465668,
+      "Test_ROC_AUC": 0.9990118055555556,
+      "Test_PR_AUC": 0.9986647515983528,
+      "Fit_Time_Sec": 3.434527635574341,
+      "Inf_ms_per_1k": 6.846189498901367
+    },
+    {
+      "Model": "MLP Neural Net",
+      "CV_Accuracy": 0.9901041666666666,
+      "CV_Accuracy_Std": 0.002083333333333343,
+      "CV_F1": 0.9901177109019346,
+      "CV_ROC_AUC": 0.9987083333333334,
+      "Test_Accuracy": 0.9933333333333333,
+      "Test_Acc_CI95_Low": 0.99,
+      "Test_Acc_CI95_High": 0.99625,
+      "Test_Precision": 0.9925124792013311,
+      "Test_Recall": 0.9941666666666666,
+      "Test_F1": 0.9933388842631141,
+      "Test_ROC_AUC": 0.9992173611111111,
+      "Test_PR_AUC": 0.9992202398919354,
+      "Fit_Time_Sec": 8.554413080215454,
+      "Inf_ms_per_1k": 4.856109619140625
+    },
+    {
+      "Model": "LightGBM",
+      "CV_Accuracy": 0.9905208333333334,
+      "CV_Accuracy_Std": 0.0012058163440406586,
+      "CV_F1": 0.9905328506025015,
+      "CV_ROC_AUC": 0.9993467881944446,
+      "Test_Accuracy": 0.9920833333333333,
+      "Test_Acc_CI95_Low": 0.9883229166666666,
+      "Test_Acc_CI95_High": 0.9954166666666666,
+      "Test_Precision": 0.9900414937759336,
+      "Test_Recall": 0.9941666666666666,
+      "Test_F1": 0.9920997920997922,
+      "Test_ROC_AUC": 0.999323611111111,
+      "Test_PR_AUC": 0.9992325824327414,
+      "Fit_Time_Sec": 6.722535610198975,
+      "Inf_ms_per_1k": 16.160011291503906
+    },
+    {
+      "Model": "Random Forest",
+      "CV_Accuracy": 0.9883333333333335,
+      "CV_Accuracy_Std": 0.0022963966338592147,
+      "CV_F1": 0.9883327410640079,
+      "CV_ROC_AUC": 0.9992488064236111,
+      "Test_Accuracy": 0.9895833333333334,
+      "Test_Acc_CI95_Low": 0.9854166666666667,
+      "Test_Acc_CI95_High": 0.9933333333333333,
+      "Test_Precision": 0.9891756869275604,
+      "Test_Recall": 0.99,
+      "Test_F1": 0.9895876718034152,
+      "Test_ROC_AUC": 0.9992586805555556,
+      "Test_PR_AUC": 0.9992044589743586,
+      "Fit_Time_Sec": 1.9009568691253662,
+      "Inf_ms_per_1k": 123.45600128173828
+    },
+    {
+      "Model": "XGBoost",
+      "CV_Accuracy": 0.9871874999999999,
+      "CV_Accuracy_Std": 0.0018221724671391621,
+      "CV_F1": 0.9872039591723848,
+      "CV_ROC_AUC": 0.9989437934027778,
+      "Test_Accuracy": 0.9883333333333333,
+      "Test_Acc_CI95_Low": 0.98375,
+      "Test_Acc_CI95_High": 0.9925,
+      "Test_Precision": 0.9850993377483444,
+      "Test_Recall": 0.9916666666666667,
+      "Test_F1": 0.9883720930232558,
+      "Test_ROC_AUC": 0.9991333333333333,
+      "Test_PR_AUC": 0.9991356010817523,
+      "Fit_Time_Sec": 11.13589882850647,
+      "Inf_ms_per_1k": 6.100893020629883
+    },
+    {
+      "Model": "Logistic Regression",
+      "CV_Accuracy": 0.9826041666666667,
+      "CV_Accuracy_Std": 0.001072461473019483,
+      "CV_F1": 0.9826472259981545,
+      "CV_ROC_AUC": 0.9974713541666667,
+      "Test_Accuracy": 0.9866666666666667,
+      "Test_Acc_CI95_Low": 0.9820833333333333,
+      "Test_Acc_CI95_High": 0.99125,
+      "Test_Precision": 0.9842454394693201,
+      "Test_Recall": 0.9891666666666666,
+      "Test_F1": 0.9866999168744804,
+      "Test_ROC_AUC": 0.9986437499999999,
+      "Test_PR_AUC": 0.9987342709127511,
+      "Fit_Time_Sec": 0.21220946311950684,
+      "Inf_ms_per_1k": 1.1515617370605469
+    },
+    {
+      "Model": "Decision Tree (Tuned)",
+      "CV_Accuracy": 0.9760416666666666,
+      "CV_Accuracy_Std": 0.0021850184336878182,
+      "CV_F1": 0.976096323110508,
+      "CV_ROC_AUC": 0.9782940538194443,
+      "Test_Accuracy": 0.9729166666666667,
+      "Test_Acc_CI95_Low": 0.9658333333333333,
+      "Test_Acc_CI95_High": 0.9791666666666666,
+      "Test_Precision": 0.9764903442485307,
+      "Test_Recall": 0.9691666666666666,
+      "Test_F1": 0.972814721873693,
+      "Test_ROC_AUC": 0.9793052083333332,
+      "Test_PR_AUC": 0.9692385360241377,
+      "Fit_Time_Sec": 1.2065815925598145,
+      "Inf_ms_per_1k": 1.623392105102539
+    }
+  ]
+}
